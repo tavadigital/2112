@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B6577">
+<title>Checkout Level Up AI</title>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAARA0lEQVR42t2beXxW1ZnHv885975b3ixEXEIRGIJgRcpmwaJoWxXG1qm0NQiin+oA7rXgfIraaY1bW9E6Mlahiq0WqiDpAq2tA26tUgUsKLtVpCDIIltC3rxL3nvPmT/ufUMiW5BQY89fL+Hce8/zO8++CAdbVXM0NSP94PfEeOK46HnWMELg8xjTSZBSBJf2sCx5i61DqS0W3hDU79J7Mi9R82AmOH+VpqbGP9CjcsAXVlcr7rzTdLj6ltKcyHisjBMlvURprPHBWLCGdrVEgRJEaazvY+FtjPl5VHZP3/PYY3UHA0H2/7cFxBZdfctliL5bIpHuNp8HP2+x2GCXyEHB+yT5wNrwfAjaFXFdbGNuPb73/YbH75+FtYJIsDdcqgXx1dUCYhNX3/o/4saeQuhuM2kPL29ABBGFiGqHxIdkF84ngpc3NpP2EOku0fjTiWtueQARG9C47/zhDytUjVTU1PiJ8bfOVLHY5Tab8bC2QPCnd1lrEIzEEo7Npmc0TL/vW6E4GMDqQEn01tTc6SfGT3pIxRLjbSaTR3BDVm/365DyKCIgiryXl3jRAOdzny/P/2r6n6iq0qxZY6Wg7YvGfvdSiSdm21zWA3Q7ZfMWS4vFWMGzwVEdsSix+FYOrCNEPHEjrp/PjMw8dn8NVXO0YK0w7uYORTqyCtEn4Xv2n8H2SgmhykIEjLFH9rxY6hsjuNqnPJoDYHc2St5oiiONmAOBYK1BO4Lvb2twpTdTf1zrIGIT4797o0TjFTbT4CHKOabsKoIWYW8mi+MEEuh5PiXxGL7dp8gPx/L1jS6X9ljHdb1X07U4BcDG+iTTVvfmmXWVJF0Pu//HFb7nSTxRkUinb0yL3C3853eLi5RahaNPxjt2ty+A1opso0cul+OMyq788JKvAvDfv/4jf3tvI9FolFjEwfcN9hA3n2qMUH3GG1QPXgJW0egHQEa0D2K4fdFg7ll6BskDcYK1BscRPH9TgzGn6+Tnz7oY7Y47lsRrpTDWUt+QpqJDKfdUfZWp36qiZ8XxVJ7YkSuHDuKE0mLe2vgBO2r34rouWqn9uEGHxH+9+3qmfvEVUo0xcr7GIhgr5HyHvHEY3vV9lu86jhU7OxJzfGxzdSYiGGNx3LIo3lLt9h86SRynH8aYj/gFRy/nIiil2JtOE9Ga6y8YypNXX8b5vXuilcI3BmstrtYMruzKqDMH4FtYtmETqWyWeCSCNPNaRMA3wgNnvU5l6V5yvsYR22QFlIBvhYg2dIjkmf1uDxxtWgIQvMiI4yjfN3sdsP2sMTTzktpGzpWQyuTwreVr/ftw+9eHM7Bb50DmjUErhVaKglvmG0OnshKmjBnBFWedwV2/m8/v31qNFiEZj2KMJW+E8liOnmW1eL5GH4jbAM/X9CytpTyWY2/exRHbUqSsFWsMCgY6FrqI8Wkrm+9oRS7vkWrI0b97F75/8TC+MbAPhEQqERyl9tMPTsjyxloGduvMvIlj+e3SldwzbwFvrn+fWCyKoyOINKKwR39DxsdCN0egNLRHcrRy7htDXX0DFeUd+K9vXsj1551NPOJiQlnWSrXKQhT2f2NgHy7scypTX1zIA//3Z7buqiUXTbIhVUaXknoyvuajJssHHO3zj/pi9uSiRB0Pu79JFKxFoERHBp59Z9vIeQatFOO/dBa/vOYy/v1zn8XVGj9k9yNhMBFBRPCNIeI4DDnl3xg5uD9547F43Ta2pXwu7/0+vnHwTBD7gOBbhVaWiOMz6fUvsHr3ccS0v78OaGYWpWj8Lfao5DzbiO/7XNj3s9w+YjhnVnZtIecHIzvQO/tkQA7CHQX9UBCbxes3MGnOy5zhzuDeIctwo1H8vGCtxXGCaLd68SDu/ttBzOBH6fg4ADhKkfM8spksvbt25gcXD+PSwf1ayPkhb9zYQGW3AMQiSg4R0wT6oSBGv/jrKlYuf5TTYy/zhc9kiDqaFTvLmPH3nszd0I2k47VKUxwRAIXjpdJZTigrZsLwc/n2BUNJxqJNcqsORbgFbED87j+vYducRYDlpJFfoPyLpwXAiBxSGxljgy0ibK03PPz8q/zqlflsqd2LpzqA5eCu8NEAIIBvLcYYxgwZyA8uHka3juVNt344BYe1AQBK2PjwfP7xo7mBGBCwf/fvjaDLjcNDEEKjf4jV/Jvv7djDPfMW8MyiN8K/td5OtAqAIFiBiKOoufFKzu/dsxm7q8O7D81udt0dv2bT1AU4ZUWIDh60vsWrbeDk64fR445LWnDK4TA1dh8QL6x+h6qHn6TRMygFrQgrWuv5BRo5GYtybq8eGGubaffDXHwo78bzWHvTk2x6ZAFueTLIYHkG6xnA4pYn2fTIAtbe9CTW80FJ8OxhLqZgfo21nNurB8lYFN+YVlv1I3J9jbWkcrnA9LXCrFnfIErw6jOsuupnbJ31Gm7HJNYPLUAgzGCDvW7HJFtnvcbKq6bh1WcQJcHe1phiEVK5XJMuarUZ/zh2v1WZKN8gWpHbuoflox5i1/MriXQsDm+cQOP7BkKQAKxniHQsZtfzK1k+6iFyW/cgWrUKhCM521EBcCTEN7yzlbeqplC/bANueTJgbUC0ws80ooqiqKIofqYR0WFc4Pm45Unql23graopNLyz9YhA+MQBKBBft2Qdy0dOIbthB05ZYh/xjsZPZXHLk/SZcQN9ZtyA2yGJn8oiYYLEej5OWYLshh0sv/R/qVuy7piBoI4F8Tvnr2DFmIfJ16bRyVgL4r3aNLFux9N3zgRK+nWlpF9X+tZMINbteLzadAsQdDJGfk8DK8Y8zM75K44JCG0HgLGIVmx75nVWj38Uaww65jYdWBxNfneK4gHd6FczgUTPCry8h5f3SPSsoF/NBIoHdCO/O7UPBD98hzGsHv8o2555PRAVY9sXANYYUMKehX/n7YkzUBEH5ehmxCsad9Zz3AV96Dv7JiIVHYIQ2HVwXAcBIhUd6Dv7Jo67oA+NO+sRRzWBoByNiji8ffNM9rz2TmgiTTvigPBCttcswhqDuE5gwyVQePmdKSpGD+H0X1yLKo4jwPyVbzN62kxGT53J/JVvBxmd4jin/+JaKkYPIb8zFdy2hHGC62B9n+1zXm/xzaPOX7SpDvB8sIQensL6lvzuFCffMIzKOy4hjMG599kXuG3OH5vc49mLlvHjkRdx60XnYV3NqQ9dGThGBY/RkeCdFmzeb1Md4LRZyhc4afQQPvzDUhp31AceolJU3v5Nutw4HGstIsLEp+cy5Y8vkUwWoUP32DeW22bNY/veeh68bATWWnrccQmRjsWs/+FcsCbwjKMOJ40acqi69icDgISOd4ezT6Xv7JvYMnMhCPuiPAt532fcz59h5l8WU1qSxLcGz9gml7a0OMmUZ19iV30Dj48dRURrutw4nGTvzkHUKNDp8qGUDekZcJJS7UwERMBayob0omxIrxb/VZfJMHraTJ5btorS0iReQTmKhFVt8KyhtDTJzFcWszPVwKzrrqA0Eaf8S70p/1LvlhFQG5YsVRuXfbDGYH1DPu8BsHl3LcPu/xnPvbmaspLiJuJVmPLyjW1yYT3fUFZSzHNvrmbY/Y+yeXctAPm8h/VNoPnbuF6r2r5RQ+EDruuw5oNtnD95Gkvee5/S4iR5329KjmYaG0lGIySjETKNjU0hbd73KS1OsuS9jZw/eRprPtiO6zr40GZsf0wB8IzB0YqF76zn/MnTeHf7TkqL4ngh8Y5WpLI5jk8W8ezN43n25vF0TBaRyuZwwnjA831Ki+K8u30nF0yeysJ31uNohWfauStcSF7OW7aKr/zkMXam0iRj0Sa2d7SmriHDKSd25IXbbmBQ9y4M6t6FF2+9gVNO7EhdQwZH6yZxSMai7Eil+cpPHmPeslU4YezfLgEoJCyfeHUJVT99As9Y4hG36cCu1tTVpxhU2ZUXbrmO0zqdiGcMnjGc9pkTeeGW6xhU2ZW6+hRuCIJvDPGIi2csl/z0CZ54dUlTnbFdAVDIBL+05l3GPj6LiOvg6H235WhF7d56LuzfmwWTrqVzeVkTtxRutXN5GQsmXcuF/XtTu7e+SRz8UKQijsPYx2fx8tp1TQq03YnAkwuXgLG42sHYIHvrKEVdXYorzhnM3AljKQ37AJonUbVS+NZSGo8x9ztjueKcwdTVpXDClJuxlojjgLH8cuGST1YEDsR+hb94flDt1apQ/xPq6lNMuOjLzLhmDK4O2FcfwJQVSmKuo5lxzRgmXPRl6upTQPAurYLiR2MYWttWnq1NAVAiJKNBDaD5xwrkjD3nTFzXZVddPXUNaVKZLD8afTEPXjYi2G8PnbZSoTNlrOXBy0bwo9FfI5XJUteQZlddPa7rMvacwft5woXzJKPRI06L6cjAs+9ojZMnYWZ4UGUXKk/o2CSHgqBUcHuVJxzHWb260+j7nH5yJ+4f/TWuGjooFIfDVItaNHUFt31Or0rO7NENz1j6nNyJKZd/nS+fdkqTwm2eFhcRXl77Lk+9tvSInMU2LYwUAp6PsqX6mN7bgZ4tfKN5YWTDzt3cPW8BT722FKUUWqRtCyOtLo3ZgmzaFgruaC1Mi2bQ8CBKhFQ2x0+ff5Up8//Ch7X1JBOxI04VHJPiqLSybnCk3GCbWY9nFr/F3fMWsHrjZmLxGFHH+Vie4idWHj+SZFPz8vii9zZy19z5PLd8LVprkrEIvmlde12bAtBcc4sIe9MZYhGXq4YO5rb/OI+Ty8taXzhtRQF00+5afvyHF3ni1cVkG/OUJOJNJfOjCt6Kxk3yENG0QSucbwwN6UzQInPhufu1yLRWLJrvzzTmgxaZ5/7C1t17KErEm77VBqF7WrsDzv62KEmE3CYfvyk7OHQiFiWVy/GnN1fzp5Vvc3xJMad1OrFJcwsH78dq3gQhIvx26UqunP40M15ZjGctRfFYky442hZylBKBzToy4OxRaKcC41vaoFOsQEA8FmHTrlpmL36TNzdspmfFCXymQykighcqSvmInGulUCIs3bCZ656o4e55C9ixN0VJUbypv7GtRitwHLG+eU9HBgwZIo7b5o2SBf895rqs2PQBT722lA/rG/hcl06UxmOBXxE2Shaqu1tq9/KD3zzHTTN/w6rNWyhJxMNGK0sbZ66MaEdZ4/1eRwcO1VZkJG3YK9iyI8YSj0SwwKtr32XOkuW4WtO/a2dcrVEiNHo+U1/8K1dNn8XzK9YSibjEI5EAIDg2rcvWIsj3wmZpWY3jdP40NEu3yQSJ44r18xvSEj9dABLjJlWreOKOT0u7/FHW8TyJFzkmm6lOT598lwIkHVUPm2zmQ7Srscd2Hs5ai2cMyXiUqOMQdRyS8SheqA+O+fyQdrXJZrans6lHsFYUVVWKR+7dJdZMEMcRlPL5JywTem/W2rbT7ocfU/HFcUSwE5j5yC5G1ijNmjWWqjk6/6uJK5y+g09Q8cSZ5PN5BM2/0rLkJZ5wTTYzNf34ffcVZqWajc3VKE5bbRNbMr9UscTlNpv2sPyLjM2JlVhc22x6RkOn+FWsWSPUzDEgzdspC7/FJsbdOkVFIt+xxgPP8+BTCESgywyO44hyMPnclPT0yRMDOvdNjzYjSoKCfnW1Sj9+7wSby4zC2I0SL3Jw3ML8ih++2LZDgm14tkCHua6SeJGDYYPXmL00PX3yRKqrVXPiD15kDgeNS8ZOLPd07HrEjhFRp4oKjYRv2tfwdDgbSRhDWC9vLWot1jztNjC17ul79xQGwls3Pf7RkfNvVccS0fx5iB2Gb84A20OQDu1lfN5aUmC3otQWQd4Q1B9SFc4i7ryz8XDj8/8PRymPRPC0+tIAAAAASUVORK5CYII=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<style>
+:root{
+  --blue:#0B6577;
+  --blue-deep:#08505E;
+  --blue-tint:#D6F1F2;
+  --navy:#08505E;
+  --ink:#10262C;
+  --body:#2E444A;
+  --muted:#4A5F64;
+  --border:#CFE0E2;
+  --surface:#E6F0F1;
+  --card:#FFFFFF;
+  --page:#F3F8F8;
+  --cta:#C2246F;
+  --cta-deep:#8A1650;
+  --cta-ink:#FFFFFF;
+  --check:#1A7F4B;
+  --danger:#B42318;
+  --danger-bg:#FDE4E1;
+  --on-sig:#FFFFFF;
+  --linkblue:#1A5FB4;
+  --field:#FFFFFF;
+  --madu:#F5C518;
+  --madu-soft:#FDF1C4;
+  --shadow:0 1px 3px rgba(8,80,94,.08);
+  --head:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --text:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--text);font-size:16px;line-height:1.6;
+  color:var(--body);background:var(--page);
+  padding-bottom:96px;
+}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--head);color:var(--ink);line-height:1.2;letter-spacing:-0.02em}
+h1{font-size:24px;font-weight:800}
+h2{font-size:19px;font-weight:800}
+h3{font-size:16px;font-weight:700}
+svg{fill:none;stroke:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ---------- topbar ---------- */
+.topbar{border-bottom:1px solid var(--border);background:var(--card);padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;color:var(--ink);font-size:16px;text-decoration:none;border-radius:8px}
+.brand:hover{color:var(--blue-deep)}
+.brand:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.brand .dot{width:28px;height:28px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex:0 0 28px}
+.brand .dot svg{width:28px;height:28px}
+.secure{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.secure svg{width:15px;height:15px;flex:0 0 15px}
+.topbar .wrap{display:flex;align-items:center}
+
+/* ---------- layout ---------- */
+main{padding:28px 0 40px}
+.intro{margin-bottom:24px}
+.intro p{margin-top:8px;font-size:15px;color:var(--body)}
+.cols{display:grid;gap:20px}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.card + .card{margin-top:20px}
+.card h2{margin-bottom:4px}
+.card .sub{font-size:14px;color:var(--muted);margin-bottom:18px}
+
+/* ---------- summary ---------- */
+.sum-item{display:flex;gap:14px;align-items:flex-start}
+.sum-thumb{flex:0 0 76px;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:var(--surface);cursor:zoom-in;padding:0;display:block}
+.sum-thumb img{width:100%;aspect-ratio:1/1;object-fit:cover;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.sum-name{font-family:var(--head);font-weight:700;color:var(--ink);font-size:16px;line-height:1.3}
+.sum-meta{font-size:13px;color:var(--muted);margin-top:4px}
+.zoomhint{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--blue);margin-top:8px;background:none;border:none;cursor:pointer;font-family:var(--text);padding:0}
+.zoomhint svg{width:13px;height:13px}
+
+.incl{list-style:none;margin-top:18px;padding-top:18px;border-top:1px solid var(--border)}
+.incl li{display:flex;gap:9px;align-items:flex-start;font-size:14px;margin-bottom:9px}
+.incl li:last-child{margin-bottom:0}
+.incl svg{flex:0 0 17px;width:17px;height:17px;margin-top:2px}
+
+.rows{margin-top:18px;padding-top:18px;border-top:1px solid var(--border)}
+.row{display:flex;justify-content:space-between;gap:16px;font-size:14px;margin-bottom:8px}
+.row:last-child{margin-bottom:0}
+.row .lbl{color:var(--muted)}
+.row .val{color:var(--ink);font-variant-numeric:tabular-nums}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.total .lbl{font-family:var(--head);font-weight:700;color:var(--ink);font-size:15px}
+.total .val{font-family:var(--head);font-weight:800;color:var(--ink);font-size:26px;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+.once{font-size:13px;color:var(--muted);margin-top:6px;text-align:right}
+
+/* ---------- form ---------- */
+.field{margin-bottom:18px}
+.field:last-of-type{margin-bottom:0}
+label{display:block;font-family:var(--head);font-weight:700;font-size:14px;color:var(--ink);margin-bottom:5px}
+.req{color:var(--danger);margin-left:2px}
+.hint{font-size:13px;color:var(--muted);margin-bottom:8px;line-height:1.5}
+input[type=text],input[type=tel],input[type=email]{
+  width:100%;height:50px;padding:0 14px;
+  font-family:var(--text);font-size:16px;color:var(--ink);
+  background:var(--field);border:1px solid var(--border);border-radius:10px;
+  transition:border-color .15s,box-shadow .15s;
+}
+input::placeholder{color:var(--muted);opacity:1}
+input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 22%,transparent)}
+input:focus-visible{outline:none}
+input[aria-invalid=true]{border-color:var(--danger);background:var(--danger-bg)}
+
+.phonewrap{display:flex;align-items:stretch}
+.prefix{
+  display:flex;align-items:center;padding:0 12px;
+  background:var(--surface);border:1px solid var(--border);border-right:none;
+  border-radius:10px 0 0 10px;
+  font-family:var(--head);font-weight:700;font-size:15px;color:var(--ink);
+  white-space:nowrap;
+}
+.phonewrap input{border-radius:0 10px 10px 0}
+.phonewrap:focus-within .prefix{border-color:var(--blue)}
+
+.err{display:none;align-items:center;gap:6px;font-size:13px;color:var(--danger);margin-top:6px}
+.err.on{display:flex}
+.err svg{width:14px;height:14px;flex:0 0 14px}
+
+/* ---------- payment ---------- */
+.pay{margin-top:8px}
+.payopt{
+  display:flex;align-items:center;gap:12px;
+  border:1px solid var(--border);border-radius:10px;padding:13px 14px;margin-bottom:10px;
+  cursor:pointer;background:var(--field);transition:border-color .15s,background .15s;
+}
+.payopt:last-child{margin-bottom:0}
+.payopt:hover{border-color:var(--blue)}
+.payopt input{width:18px;height:18px;flex:0 0 18px;accent-color:var(--blue);margin:0}
+.payopt img{height:22px;width:auto;flex:0 0 auto}
+.payopt span{font-size:15px;color:var(--ink)}
+.payopt.sel{border-color:var(--blue);background:var(--blue-tint)}
+.payopt.locked{cursor:default}
+.payopt.locked:hover{border-color:var(--blue)}
+.payopt{flex-wrap:wrap}
+.paynote{flex-basis:100%;font-size:12px;color:var(--muted);padding-left:30px}
+.payopt.locked .paynote{padding-left:0}
+.payinfo{display:flex;gap:10px;align-items:flex-start;background:var(--blue-tint);border-radius:10px;padding:13px 14px;font-size:14px;color:var(--ink)}
+.payinfo svg{flex:0 0 17px;width:17px;height:17px;margin-top:2px}
+
+/* ---------- alert ---------- */
+.alert{
+  display:none;gap:10px;align-items:flex-start;
+  background:var(--danger-bg);border:1px solid var(--danger);border-radius:10px;
+  padding:13px 14px;margin-bottom:18px;font-size:14px;color:var(--danger);
+}
+.alert.on{display:flex}
+.alert svg{flex:0 0 17px;width:17px;height:17px;margin-top:2px}
+.alert strong{display:block;font-family:var(--head);margin-bottom:2px}
+
+/* ---------- notice ---------- */
+.notice{display:flex;gap:10px;align-items:flex-start;margin-top:22px;background:color-mix(in srgb,var(--cta) 14%,var(--card));border:1px solid color-mix(in srgb,var(--cta) 45%,transparent);border-radius:10px;padding:13px 14px;font-size:14px;line-height:1.55;color:var(--ink)}
+.notice svg{flex:0 0 17px;width:17px;height:17px;margin-top:2px;color:var(--cta-deep)}
+.notice + .btn{margin-top:14px}
+
+/* ---------- submit ---------- */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;height:56px;margin-top:22px;
+  background:var(--cta);color:var(--cta-ink);
+  font-family:var(--head);font-size:17px;font-weight:700;
+  border:none;border-radius:10px;cursor:pointer;
+  box-shadow:0 4px 14px color-mix(in srgb,var(--cta) 35%,transparent);
+  transition:background .2s,transform .2s var(--ease);
+}
+.btn:hover:not(:disabled){background:var(--cta-deep)}
+.btn:active:not(:disabled){transform:scale(.98)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.spinner{width:18px;height:18px;border:2px solid color-mix(in srgb,var(--cta-ink) 45%,transparent);border-top-color:var(--cta-ink);border-radius:50%;animation:spin .7s linear infinite;display:none}
+.btn.busy .spinner{display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.trust{list-style:none;margin-top:16px}
+.trust li{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);margin-bottom:8px}
+.trust li:last-child{margin-bottom:0}
+.trust svg{flex:0 0 16px;width:16px;height:16px;margin-top:1px}
+
+footer{padding:28px 0 8px;text-align:center}
+footer p{font-size:13px;color:var(--muted)}
+
+/* ---------- lightbox ---------- */
+.lb{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(8,80,94,.9);
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.lb.on{display:flex}
+.lb-inner{position:relative;max-width:900px;width:100%}
+.lb img{
+  width:100%;height:auto;max-height:82vh;object-fit:contain;border-radius:12px;
+  -webkit-user-select:none;user-select:none;-webkit-user-drag:none;pointer-events:none;
+}
+.lb-close{
+  position:absolute;top:-14px;right:-14px;
+  width:40px;height:40px;border-radius:50%;
+  background:var(--card);border:1px solid var(--border);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+}
+.lb-close svg{width:18px;height:18px}
+@media (max-width:600px){
+  .lb-close{top:-52px;right:0}
+}
+
+@media (min-width:900px){
+  body{padding-bottom:40px}
+  h1{font-size:30px}
+  main{padding:40px 0 56px}
+  .cols{grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+  .col-sum{position:sticky;top:28px;order:2}
+  .col-form{order:1}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+
+  /* ---------- hint email besar ---------- */
+  .hint-big{font-size:18px;font-weight:700;line-height:1.5;color:var(--ink);margin:2px 0 12px;padding:2px 0 2px 14px;border-left:4px solid var(--cta)}
+  #customerEmail{height:56px}
+  /* ---------- panduan klik link, bukan tombol ---------- */
+  .guide{margin-top:22px;border:3px solid var(--cta);border-radius:12px;padding:16px;background:var(--card)}
+  .guide h3{font-size:21px;margin-bottom:4px;letter-spacing:-0.01em}
+  .g-row{display:flex;gap:12px;align-items:flex-start;border-radius:10px;padding:12px;margin-top:10px;font-size:17px;line-height:1.45;color:var(--ink)}
+  .g-row b{color:var(--ink)}
+  .g-ico{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;line-height:1;color:var(--on-sig)}
+  .g-do{background:color-mix(in srgb,var(--check) 14%,var(--card));border:2px solid var(--check)}
+  .g-do .g-ico{background:var(--check)}
+  .g-dont{background:var(--danger-bg);border:2px solid var(--danger)}
+  .g-dont .g-ico{background:var(--danger)}
+  .g-ex{display:block;margin-top:8px;font-size:14px;line-height:1.3}
+  .g-link{color:var(--linkblue);text-decoration:underline;word-break:break-all}
+  .g-btn{display:inline-block;background:#0BA9E8;color:#fff;font-weight:700;border-radius:7px;padding:7px 16px;opacity:.85}
+  .gnote{font-size:13px;color:var(--muted);margin-top:10px}
+  .gnote + .btn{margin-top:14px}
+  .row .val.disc{color:var(--check);font-weight:600}
+  .row .val s{color:var(--muted)}
+
+  /* ===== Level Up AI: toska, magenta sinyal, latar es ===== */
+  h1{font-weight:800;font-size:27px;line-height:1.15;color:var(--blue-deep)}
+  h2{font-size:21px;color:var(--blue-deep)}
+  .topbar{background:var(--card);border-bottom-color:var(--border)}
+  .brand{display:inline-block;white-space:nowrap;font-family:var(--head);font-size:18px;font-weight:800;letter-spacing:-0.02em;color:var(--ink);line-height:1.2}
+  .secure{white-space:nowrap}
+  .topbar .wrap{gap:12px}
+  @media (max-width:390px){.brand{font-size:16px}.secure{font-size:12px}}
+  @media (max-width:340px){.secure{font-size:0;gap:0}.secure svg{width:20px;height:20px;flex-basis:20px}}
+  @media (max-width:899px){.cols{grid-template-columns:minmax(0,1fr)}.card{min-width:0}}
+  .brand em{font-style:normal;color:var(--blue)}
+  .brand:hover{color:var(--ink)}
+  .brand:hover em{color:var(--blue-deep)}
+  .sum-name{color:var(--blue-deep);font-size:18px}
+  .sum-thumb{background:var(--surface)}
+  .sum-thumb img{object-position:top}
+  .total .val{color:var(--blue-deep);font-size:30px}
+  .row .val.disc{color:var(--blue);font-weight:700}
+  .zoomhint{color:var(--blue);font-weight:700}
+  .payinfo{color:var(--ink)}
+  .btn{height:58px;font-size:18px;font-weight:800;border-radius:12px;box-shadow:0 3px 0 var(--cta-deep);transition:transform .1s ease,box-shadow .1s ease,background .1s ease}
+  .btn:hover:not(:disabled){background:#A31C5C;transform:translateY(-1px);box-shadow:0 4px 0 var(--cta-deep)}
+  .btn:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 var(--cta-deep)}
+  :focus-visible{outline-color:var(--madu)}
+  .email-warn{display:flex;gap:12px;align-items:flex-start;background:var(--madu-soft);border:2.5px solid var(--madu);border-radius:12px;padding:14px;margin:4px 0 12px;font-size:17.5px;font-weight:700;line-height:1.45;color:var(--ink)}
+  .email-warn b{color:#8A5A06;font-weight:800}
+  .email-warn svg{flex:0 0 26px;width:26px;height:26px;margin-top:1px;color:#B97A0A}
+  .email-echo{display:none;margin-top:10px;font-size:15px;color:var(--body);word-break:break-all}
+  .email-echo.on{display:block}
+  .email-echo b{display:block;font-size:19px;color:var(--blue-deep);font-weight:800;margin-top:2px}
+  .email-fix{display:none;margin-top:8px;font-size:15px;color:var(--ink);background:var(--danger-bg);border:1.5px solid var(--danger);border-radius:10px;padding:10px 12px}
+  .email-fix.on{display:block}
+  .email-fix button{font:inherit;font-weight:800;color:var(--blue-deep);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline;word-break:break-all}
+  .guide{border:3px solid var(--madu);background:var(--card)}
+  .guide h3{font-size:21px;color:var(--blue-deep)}
+  .g-do{background:var(--blue-tint);border:2px solid var(--blue)}
+  .notice svg{color:var(--madu)}
+  .lb{background:rgba(8,80,94,.92)}
+/* ===== Sales page ringkas di atas checkout (model demo / quiz). Semua class berawalan sp- ===== */
+.sp{background:var(--page);color:var(--ink);font-family:var(--text);}
+.sp-wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+.sp-narrow{max-width:680px;margin:0 auto;}
+.sp-sec{padding:44px 0;border-bottom:1px solid var(--border);}
+@media(min-width:768px){.sp-sec{padding:60px 0;}}
+.sp-alt{background:var(--card);}
+.sp h2,.sp h3{font-family:var(--head);color:var(--blue-deep);letter-spacing:-0.02em;line-height:1.2;margin:0;}
+.sp h2{font-size:clamp(25px,4.2vw,34px);font-weight:800;}
+.sp h3{font-size:19px;font-weight:700;}
+.sp p{margin:0 0 12px;color:var(--muted);font-size:16.5px;line-height:1.6;}
+.sp p:last-child{margin-bottom:0;}
+.sp-eb{font-size:13.5px;font-weight:800;color:var(--blue);margin:0 0 10px;}
+.sp-center{text-align:center;}
+.sp-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--cta);color:var(--cta-ink);text-decoration:none;font-weight:800;font-size:17px;padding:16px 28px;border-radius:12px;box-shadow:0 3px 0 var(--cta-deep);width:100%;}
+@media(min-width:560px){.sp-btn{width:auto;}}
+.sp-btn:hover{background:#A31C5C;}
+.sp-note{font-size:14px;color:var(--muted);margin-top:10px;}
+
+/* hero */
+.sp-hero{padding:30px 0 40px;background:var(--card);border-bottom:1px solid var(--border);}
+.sp-hero-grid{display:grid;gap:22px;align-items:center;}
+@media(min-width:900px){.sp-hero{padding:56px 0;}.sp-hero-grid{grid-template-columns:1fr 400px;gap:52px;}}
+.sp-hero h1{font-family:var(--head);font-size:clamp(30px,5.4vw,46px);font-weight:800;line-height:1.08;letter-spacing:-0.03em;color:var(--blue-deep);margin:0;}
+.sp-hero .sp-lead{font-size:17.5px;color:var(--muted);margin:16px 0 22px;}
+.sp-hero img{width:100%;height:auto;display:block;border-radius:18px;}
+
+/* pilar */
+.sp-pilar{border-left:4px solid var(--blue);padding:4px 0 4px 18px;margin-top:20px;}
+.sp-pilar.p1{border-color:#F5C518;}
+.sp-pilar.p2{border-color:#C2246F;}
+.sp-pilar.p3{border-color:#1A7F4B;}
+.sp-pilar h3{font-size:17.5px;margin-bottom:4px;}
+.sp-gold{font-family:var(--head);font-size:23px;font-weight:800;color:var(--blue-deep);line-height:1.3;margin-top:26px;}
+
+/* fitur dengan screenshot: geser di HP, 3 kolom di desktop */
+.sp-fitur{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 20px 8px;margin:26px -20px 0;}
+.sp-fitur::-webkit-scrollbar{display:none;}
+.sp-f{flex:0 0 78%;scroll-snap-align:center;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px 14px 18px;}
+.sp-alt .sp-f{background:var(--page);}
+.sp-f img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--border);margin-bottom:14px;}
+.sp-f h3{margin-bottom:6px;}
+.sp-f p{font-size:15.5px;}
+@media(min-width:900px){.sp-fitur{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:0;margin:30px 0 0;}.sp-f{flex:none;}}
+.sp-geser{font-size:13.5px;color:var(--muted);text-align:center;margin-top:8px;}
+@media(min-width:900px){.sp-geser{display:none;}}
+.sp-aturan{background:var(--madu-soft);border-radius:14px;padding:16px 18px;margin-top:22px;font-size:16px;color:var(--ink);text-align:center;}
+.sp-aturan b{color:var(--blue-deep);}
+.sp-also{font-size:15.5px;color:var(--muted);text-align:center;margin-top:18px;}
+
+/* testimoni */
+.sp-testi{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 20px 6px;margin:24px -20px 0;}
+.sp-testi::-webkit-scrollbar{display:none;}
+.sp-testi img{flex:0 0 74%;scroll-snap-align:center;width:100%;height:auto;border:1px solid var(--border);border-radius:16px;background:var(--card);}
+@media(min-width:700px){.sp-testi img{flex:0 0 40%;}}
+@media(min-width:1024px){.sp-testi{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:0;margin:28px auto 0;max-width:860px;}.sp-testi img{flex:none;}}
+
+/* jelas */
+.sp-dua{display:grid;gap:16px;margin-top:24px;}
+@media(min-width:700px){.sp-dua{grid-template-columns:1fr 1fr;}}
+.sp-kartu{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 22px;}
+.sp-kartu.ya{border-top:4px solid #1A7F4B;}
+.sp-kartu.no{border-top:4px solid var(--blue-deep);}
+.sp-kartu ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:15.5px;}
+.sp-kartu li{margin-bottom:7px;}
+
+/* yang lo dapet */
+.sp-dapet{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px 22px;max-width:620px;margin:0 auto;}
+.sp-dapet ul{list-style:none;padding:0;margin:14px 0 0;columns:1;}
+@media(min-width:560px){.sp-dapet ul{columns:2;column-gap:26px;}}
+.sp-dapet li{position:relative;padding:7px 0 7px 26px;font-size:15.5px;break-inside:avoid;}
+.sp-dapet li::before{content:"✓";position:absolute;left:0;top:7px;font-weight:800;color:var(--blue);}
+.sp-sekali{text-align:center;background:var(--madu-soft);border-radius:14px;padding:16px 18px;margin:20px 0 0;font-size:16px;color:var(--ink);}
+.sp-sekali b{display:block;font-size:18px;color:var(--blue-deep);}
+
+/* FAQ paling bawah */
+.sp-faq{padding:40px 0 48px;}
+.sp-key{background:var(--card);border:3px solid var(--madu);border-radius:14px;padding:20px 22px;margin:0 auto 16px;max-width:680px;}
+.sp-key h3{font-size:clamp(19px,3vw,22px);margin-bottom:12px;}
+.sp-key p{font-size:16.5px;margin:0 0 10px;}
+.sp-key ol{margin:0;padding:0 0 0 24px;font-size:17.5px;line-height:1.5;color:var(--ink);}
+.sp-key li{margin-bottom:10px;padding-left:4px;}
+.sp-key li:last-child{margin-bottom:0;}
+.sp-key li::marker{font-weight:800;color:var(--blue);}
+.sp-key b{color:var(--blue-deep);}
+
+/* paragraf berkelas khusus menang atas aturan umum .sp p */
+.sp p.sp-gold{font-size:22px;font-weight:800;color:var(--navy);line-height:1.3;margin:28px 0 0;}
+.sp p.sp-aturan{margin-top:20px;font-size:16px;color:var(--ink);}
+.sp p.sp-also{font-size:15.5px;margin-top:18px;}
+.sp p.sp-note{font-size:14px;margin-top:10px;}
+.sp p.sp-geser{font-size:13.5px;margin-top:8px;}
+.sp-acuan{font-size:14.5px;color:var(--muted);text-align:center;margin-top:16px;}
+.sp p.sp-acuan{font-size:14.5px;margin-top:16px;}
+.sp-hero .sp-eb{color:var(--blue);}
+</style>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Level Up AI, kembali ke halaman utama">Level Up <em>AI</em></a>
+    <div class="secure">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5l6 2.2v4.6c0 3.6-2.4 6.6-6 8.2-3.6-1.6-6-4.6-6-8.2V4.7l6-2.2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 10.1l1.9 1.9 3.4-3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Pembayaran aman
+    </div>
+  </div>
+</header>
+
+<div class="sp">
+
+  <!-- hero -->
+  <div class="sp-hero">
+    <div class="sp-wrap sp-hero-grid">
+      <div>
+        <p class="sp-eb">Untuk pekerja yang ngerasa ketinggalan soal AI</p>
+        <h1>Takut Kegeser AI? Pakai Dia Buat Naik Level.</h1>
+        <p class="sp-lead">Level Up AI itu jalur belajar pakai AI buat kerjaan, 15 menit sehari selama 28 hari, dari HP. Tiap hari polanya sama: satu pelajaran pendek, satu latihan yang langsung dinilai, satu hasil kerja yang kamu simpan.</p>
+        <a class="sp-btn" href="#bayar">Langsung ke pembayaran ↓</a>
+        <p class="sp-note">Dibuka dari browser HP atau laptop. Tanpa install, tanpa akun.</p>
+      </div>
+      <div><img src="img/hero-mockup.webp" alt="Level Up AI: takut kegeser AI? Pakai dia buat naik level. Belajar pakai AI buat kerjaan dari HP, 15 menit sehari selama 28 hari" width="1080" height="1350"></div>
+    </div>
+  </div>
+
+  <!-- mekanisme -->
+  <div class="sp-sec">
+    <div class="sp-wrap sp-narrow">
+      <p class="sp-eb">Caranya</p>
+      <h2>Tangga 28 Hari, Pola 1-1-1.</h2>
+      <div class="sp-pilar"><h3>1. Tes Level Awal</h3><p>Sekitar 5 menit. Biar kelihatan kamu mulai dari mana.</p></div>
+      <div class="sp-pilar p2"><h3>2. Jalur 28 Hari</h3><p>Tiap hari satu pelajaran, satu latihan, satu hasil kerja. 4 level: Kenal AI dari HP, Kerja Lebih Cepat, Hasil Kerja Pro, Naik Level.</p></div>
+      <div class="sp-pilar p1"><h3>3. Rapor Naik Level</h3><p>Hari 14 dan Hari 28 kamu tes lagi. Lihat sendiri skormu naik di mana.</p></div>
+      <p class="sp-gold">Targetnya bukan hafal istilah AI. Targetnya tiap hari ada satu hasil kerja yang beneran kepakai.</p>
+      <p class="sp-aturan"><b>Aturan yang dijaga app:</b> Maksimal 2 pelajaran sehari. Bolong nggak bikin mulai dari nol, kamu lanjut dari hari terakhir.</p>
+    </div>
+  </div>
+
+  <!-- latihan tiap hari -->
+  <div class="sp-sec sp-alt">
+    <div class="sp-wrap">
+      <div class="sp-narrow sp-center">
+        <p class="sp-eb">Yang kebuka di app</p>
+        <h2>Yang kamu latih tiap hari</h2>
+      </div>
+      <div class="sp-fitur">
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/hariini-d.webp" width="1400" height="875"><img src="img/hariini.webp" alt="Layar Hari Ini: Level 2 Kerja Lebih Cepat, Hari 14, satu pelajaran sekitar 15 menit, tombol Mulai pelajaran hari ini dan Lagi sempit? Versi 5 menit" width="728" height="1575" loading="lazy"></picture>
+          <h3>Hari Ini</h3>
+          <p>Kartu Hari N dengan satu pelajaran 15 menit. Lagi padat? Pilih <b>Versi 5 menit</b>, tetap dihitung.</p>
+        </div>
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/lab-d.webp" width="1400" height="875"><img src="img/lab.webp" alt="Layar Lab Prompt kasus Balas ulasan bintang 2: skor perintah 100 dari 100, keenam unsur peran, tugas, konteks, data, format, dan batas sudah ada, tombol Coba di ChatGPT dan Coba di Gemini" width="728" height="1575" loading="lazy"></picture>
+          <h3>Lab Prompt</h3>
+          <p>Kamu nulis perintah buat kasus kerja beneran, lalu dinilai dari 6 unsur: peran, tugas, konteks, data, format hasil, batas. Langsung kelihatan bagian mana yang kurang.</p>
+        </div>
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/mentor-d.webp" width="1400" height="875"><img src="img/mentor.webp" alt="Layar Mentor Saku: kotak tanya, jawaban topik Atasan dan tempat kerja, daftar pertanyaan yang sering ditanya seperti AI-nya jawab ngaco dan Aku cuma punya HP" width="728" height="1575" loading="lazy"></picture>
+          <h3>Mentor Saku</h3>
+          <p>Macet di tengah jalan? Ketik pertanyaanmu atau pilih yang sering ditanya, jawabannya langsung keluar.</p>
+        </div>
+      </div>
+      <p class="sp-geser">Geser untuk lihat yang lain →</p>
+    </div>
+  </div>
+
+  <!-- hasil kelihatan -->
+  <div class="sp-sec">
+    <div class="sp-wrap">
+      <div class="sp-narrow sp-center">
+        <p class="sp-eb">Hasil kerja beneran</p>
+        <h2>Biar hasilnya kelihatan orang lain</h2>
+      </div>
+      <div class="sp-fitur">
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/studio-d.webp" width="1400" height="875"><img src="img/studio.webp" alt="Layar proyek Studio Kerja Laporan penjualan plus grafik: tugasnya dari atasan, lalu langkah demi langkah dari unduh data contoh sampai bikin grafik di Google Spreadsheet" width="728" height="1575" loading="lazy"></picture>
+          <h3>Studio Kerja</h3>
+          <p>6 proyek kerja beneran, contohnya laporan penjualan + grafik dari data contoh. App ngasih langkah, perintah, dan daftar cek; kamu bikin hasilnya di Google Spreadsheet, Slide, atau Canva versi gratis.</p>
+        </div>
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/naik-d.webp" width="1400" height="875"><img src="img/naik.webp" alt="Layar Ngomong ke Atasan: naskah siap pakai seperti Menawarkan bantuan rekap mingguan dan Minta dicoba tugas baru, masing-masing dengan tombol Salin naskah" width="728" height="1575" loading="lazy"></picture>
+          <h3>Naik Level</h3>
+          <p>Naskah <b>Ngomong ke Atasan</b>, baris <b>CV &amp; Profil</b>, dan <b>Portofolio Saku</b> buat nunjukin hasil kerjamu saat evaluasi atau interview.</p>
+        </div>
+        <div class="sp-f">
+          <picture><source media="(min-width:900px)" srcset="img/rapor-d.webp" width="1400" height="875"><img src="img/rapor.webp" alt="Layar Rapor Naik Level: skor 5 area awal dibanding Hari 28 untuk Prompt, Tulis dan Pesan, Data dan Laporan, Presentasi, dan Alur Berulang" width="728" height="1575" loading="lazy"></picture>
+          <h3>Rapor Naik Level</h3>
+          <p>Skor Hari 1 dibanding Hari 28 per area, plus Kartu Lulus 28 Hari.</p>
+        </div>
+      </div>
+      <p class="sp-geser">Geser untuk lihat yang lain →</p>
+      <p class="sp-also">Juga ada Racik Prompt 6 cetakan, Menit Hemat (catat menit yang kamu hemat), Versi 5 menit, pengingat ke kalender HP, Pindah Progres ke HP baru, dan 5 bonus siap cetak.</p>
+    </div>
+  </div>
+
+  <!-- testimoni -->
+  <div class="sp-sec sp-alt">
+    <div class="sp-wrap">
+      <div class="sp-narrow sp-center">
+        <h2>Cerita dari yang sudah pakai.</h2>
+        <p style="margin-top:10px;">Nomor disensor untuk menjaga privasi.</p>
+      </div>
+      <div class="sp-testi">
+        <img src="img/testi1.webp" alt="Screenshot WhatsApp: pelayan resto cerita laporan kejadian shift yang dia tulis dengan bantuan latihan di Lab Prompt" width="748" height="1564" loading="lazy">
+        <img src="img/testi2.webp" alt="Screenshot WhatsApp: admin toko bangunan cerita bikin laporan dan grafik dari proyek Studio Kerja" width="748" height="1564" loading="lazy">
+        <img src="img/testi3.webp" alt="Screenshot WhatsApp: pramuniaga cerita waktu membuka Kartu Lulus 28 Hari dan melihat skornya naik" width="748" height="1564" loading="lazy">
+        <img src="img/testi4.webp" alt="Screenshot WhatsApp: barista cerita ngomong ke atasannya pakai naskah dari menu Naik Level" width="748" height="1564" loading="lazy">
+        <img src="img/testi5.webp" alt="Screenshot WhatsApp: ibu yang membelikan anaknya cerita soal CV dan latihan interview anaknya" width="748" height="1564" loading="lazy">
+      </div>
+      <p class="sp-geser">Geser untuk lihat cerita lainnya →</p>
+    </div>
+  </div>
+
+  <!-- jelas -->
+  <div class="sp-sec">
+    <div class="sp-wrap">
+      <div class="sp-narrow sp-center"><h2>Supaya jelas dari awal</h2></div>
+      <div class="sp-dua">
+        <div class="sp-kartu ya">
+          <h3>Level Up AI bisa</h3>
+          <ul>
+            <li>ngajarin pakai ChatGPT, Gemini, dan Copilot versi gratis buat kerjaan harian</li>
+            <li>ngasih latihan nulis perintah yang langsung dinilai</li>
+            <li>nuntun bikin laporan, grafik, pesan, dan presentasi dari contoh kerja beneran</li>
+            <li>nunjukin sendiri skormu naik di Hari 14 dan Hari 28</li>
+            <li>dipakai dari HP. Laptop membantu, tapi nggak wajib.</li>
+          </ul>
+        </div>
+        <div class="sp-kartu no">
+          <h3>Supaya nggak salah paham</h3>
+          <ul>
+            <li>Nggak perlu bayar langganan AI apa pun. Yang dipakai versi gratis milikmu sendiri.</li>
+            <li>Bukan sertifikat resmi, dan nggak menjanjikan naik jabatan, gaji, kerjaan baru, atau klien.</li>
+            <li>Hasilnya tergantung latihanmu. 15 menit sehari itu kebiasaan dasarnya.</li>
+            <li>Jangan tempel data rahasia kantor ke alat AI. Caranya diajarkan di Hari 5.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- yang didapat -->
+  <div class="sp-sec sp-alt">
+    <div class="sp-wrap">
+      <div class="sp-dapet">
+        <h2 class="sp-center" style="font-size:clamp(22px,3.6vw,28px);">Yang kamu dapat</h2>
+        <ul>
+          <li>Tes Level Awal + titik mulai</li>
+          <li>Jalur 28 Hari: 4 level, pelajaran 15 menit + Versi 5 menit</li>
+          <li>Lab Prompt dengan skor 6 unsur + Racik Prompt</li>
+          <li>Studio Kerja, 6 proyek kerja beneran</li>
+          <li>Mentor Saku</li>
+          <li>Rapor Naik Level Hari 14 dan Hari 28 + Menit Hemat</li>
+          <li>Portofolio Saku + Naik Level: Ngomong ke Atasan, CV &amp; Profil, Jasa Pertama</li>
+          <li>Bonus: Kartu 50 Prompt Kerja</li>
+          <li>Bonus: Template Laporan &amp; Grafik</li>
+          <li>Bonus: Lembar Rencana 28 Hari</li>
+          <li>Bonus: Naskah Naik Level</li>
+          <li>Bonus: Kartu Lulus 28 Hari</li>
+        </ul>
+        <div class="sp-sekali"><b>Sekali bayar, tanpa langganan.</b>Semua fitur langsung terbuka, tanpa paket basic dan premium.</div>
+        <div class="sp-center" style="margin-top:20px;"><a class="sp-btn" href="#bayar">Lanjut ke pembayaran ↓</a></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<main id="bayar">
+  <div class="wrap">
+
+    <div class="intro">
+      <h1>Selesaikan pesanan kamu</h1>
+      <p>Isi data di bawah, lalu selesaikan pembayaran. Setelah pembayaran terkonfirmasi, kamu diarahkan ke halaman sukses Level Up AI.</p>
+    </div>
+
+    <div class="cols">
+
+      <!-- ============ RINGKASAN ============ -->
+      <div class="col-sum">
+        <section class="card" aria-labelledby="sum-title">
+          <h2 id="sum-title">Yang kamu beli</h2>
+          <p class="sub">Akses penuh Level Up AI</p>
+
+          <div class="sum-item">
+            <button type="button" class="sum-thumb" id="zoomBtn" aria-label="Perbesar gambar produk">
+              <img id="thumbImg"
+                   src="img/hero-mockup.webp"
+                   alt="Level Up AI: takut kegeser AI? Pakai dia buat naik level. Belajar pakai AI buat kerjaan dari HP, 15 menit sehari selama 28 hari" draggable="false">
+            </button>
+            <div>
+              <div class="sum-name" id="prodName">Level Up AI</div>
+              <div class="sum-meta">Program 28 hari, semua fitur terbuka</div>
+              <button type="button" class="zoomhint" id="zoomLink">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" stroke="currentColor" stroke-width="1.4"/><path d="M10.4 10.4L14 14M7 5.2v3.6M5.2 7h3.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                Lihat tampilan aplikasi
+              </button>
+            </div>
+          </div>
+
+          <ul class="incl">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--check)"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Tes Level Awal + Jalur 28 Hari</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--check)"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Lab Prompt dengan skor 6 unsur</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--check)"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Studio Kerja + Mentor Saku + Rapor Naik Level</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="var(--check)"/><path d="M5.8 10.2l2.7 2.7 5.7-5.8" stroke="var(--card)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> 5 bonus siap cetak</li>
+          </ul>
+
+          <div class="rows" id="rows">
+            <div class="row"><span class="lbl">Harga normal</span><span class="val"><s>Rp299.000</s></span></div>
+            <div class="row"><span class="lbl">Potongan perkenalan</span><span class="val disc">−Rp200.000</span></div>
+            <div class="row"><span class="lbl">Harga produk</span><span class="val" id="rowPrice">Rp99.000</span></div>
+          </div>
+
+          <div class="total">
+            <span class="lbl">Total bayar</span>
+            <span class="val" id="totalPrice">Rp99.000</span>
+          </div>
+          <p class="once">Sekali bayar untuk program 28 hari dan semua alat, tanpa langganan.</p>
+        </section>
+      </div>
+
+      <!-- ============ FORM ============ -->
+      <div class="col-form">
+        <section class="card" aria-labelledby="form-title">
+          <h2 id="form-title">Data kamu</h2>
+          <p class="sub">Dipakai untuk mengirim Panduan Akses dan konfirmasi pesanan.</p>
+
+          <div class="alert" id="alertBox" role="alert" tabindex="-1">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.8v4.8M10 13.6v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <div><strong id="alertTitle">Ada yang belum diisi</strong><span id="alertMsg">Cek lagi kolom yang ditandai merah di bawah.</span></div>
+          </div>
+
+          <form id="checkoutForm" novalidate>
+
+            <div class="field">
+              <label for="customerName">Nama lengkap<span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="customerName" name="customerName" autocomplete="name"
+                     placeholder="Contoh: Rina Lestari" aria-required="true"
+                     aria-describedby="errName">
+              <p class="err" id="errName" role="alert">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.6v4M8 10.8v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span></span>
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="customerPhone">Nomor WhatsApp<span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="phoneHint">Kami kirim konfirmasi pesanan ke nomor ini.</p>
+              <div class="phonewrap">
+                <span class="prefix" aria-hidden="true">+62</span>
+                <input type="tel" id="customerPhone" name="customerPhone" inputmode="numeric"
+                       autocomplete="tel-national" placeholder="81234567890" aria-required="true"
+                       aria-describedby="phoneHint errPhone" maxlength="15">
+              </div>
+              <p class="err" id="errPhone" role="alert">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.6v4M8 10.8v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span></span>
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="customerEmail">Email<span class="req" aria-hidden="true">*</span></label>
+              <div class="email-warn" id="emailHint">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2L12 3.2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.6M12 17.4v.1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                <div><b>Penting:</b> Panduan Akses dan kode masuk dikirim ke email ini. Pakai email yang kamu buka tiap hari, dan pastikan nggak ada salah ketik.</div>
+              </div>
+              <input type="email" id="customerEmail" name="customerEmail" autocomplete="email"
+                     placeholder="nama@email.com" aria-required="true"
+                     aria-describedby="emailHint emailEcho errEmail">
+              <p class="email-echo" id="emailEcho" aria-live="polite">Kode akan dikirim ke: <b id="emailEchoVal"></b></p>
+              <p class="email-fix" id="emailFix">Maksud kamu <button type="button" id="emailFixBtn"></button>?</p>
+              <p class="err" id="errEmail" role="alert">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.6v4M8 10.8v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span></span>
+              </p>
+            </div>
+
+            <div class="field" id="payField">
+              <label id="payLabel" for="payGroup">Metode pembayaran</label>
+              <div class="pay" id="payGroup" role="radiogroup" aria-labelledby="payLabel">
+                <div class="payinfo" id="payInfo">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5M10 6.3v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>Metode pembayaran dipilih di halaman berikutnya. Tersedia QRIS, transfer bank, dan e-wallet.</span>
+                </div>
+              </div>
+              <p class="err" id="errPay" role="alert">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.8" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.6v4M8 10.8v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span></span>
+              </p>
+            </div>
+
+            <div class="guide" role="note" aria-labelledby="guideTitle">
+              <h3 id="guideTitle">Setelah bayar, buka emailmu</h3>
+              <div class="g-row g-do">
+                <span class="g-ico" aria-hidden="true">&#10003;</span>
+                <div><b>Klik LINK BIRU</b> di dalam isi email, yang diawali <b>drive.google.com</b>. Itu Panduan Akses berisi kode masuk.
+                  <span class="g-ex g-link">drive.google.com/file/d/…</span>
+                </div>
+              </div>
+              <div class="g-row g-dont">
+                <span class="g-ico" aria-hidden="true">&#10005;</span>
+                <div><b>Jangan klik tombol biru &quot;Unduh Produk&quot;.</b> Itu bukan panduannya.
+                  <span class="g-ex"><span class="g-btn">Unduh Produk</span></span>
+                </div>
+              </div>
+            </div>
+            <p class="gnote">Harap bayar sesuai nominal yang tertera.</p>
+
+            <button type="submit" class="btn" id="submitBtn">
+              <span class="spinner" aria-hidden="true"></span>
+              <span id="submitLabel">Lanjut ke Pembayaran</span>
+            </button>
+
+            <ul class="trust">
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5l6 2.2v4.6c0 3.6-2.4 6.6-6 8.2-3.6-1.6-6-4.6-6-8.2V4.7l6-2.2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg> Pembayaran diproses lewat gateway resmi, data kartu dan rekening tidak disimpan di halaman ini.</li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3.5" y="8.5" width="13" height="8.5" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6.8 8.5V6.3a3.2 3.2 0 016.4 0v2.2" stroke="currentColor" stroke-width="1.4"/></svg> Dibuka dari browser HP atau laptop. Tanpa install, tanpa akun, cukup satu kode.</li>
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.4"/><path d="M4 17c.8-3.2 3.2-5 6-5s5.2 1.8 6 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg> Progres dan hasil kerjamu tersimpan di HP kamu, bukan di server.</li>
+            </ul>
+
+          </form>
+        </section>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<div class="sp sp-faq">
+  <div class="sp-wrap">
+    <div class="sp-key">
+      <h3>Aku sudah bayar. Kode aksesnya di mana?</h3>
+      <ol>
+        <li>Buka email dari Scalev.</li>
+        <li>Klik <b>link biru yang diawali drive.google.com</b> (Panduan Akses).</li>
+        <li>Kode akses ada di halaman pertama PDF itu.</li>
+      </ol>
+      <p style="margin-top:10px;font-size:15px;">Belum ada di kotak masuk? Cek folder Spam atau Promosi.</p>
+    </div>
+    <div class="sp-key">
+      <h3>Sudah klik "Unduh Produk", tapi nggak ada kodenya.</h3>
+      <p>Nggak apa-apa, cuma salah klik. Tombol Unduh Produk bukan panduannya. Buka lagi email dari Scalev, lalu:</p>
+      <ol>
+        <li>Cari <b>link biru yang diawali drive.google.com</b>.</li>
+        <li>Klik link itu, bukan tombolnya.</li>
+        <li>Kodenya ada di PDF Panduan Akses yang terbuka.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Level Up AI: jalur belajar pakai AI buat kerjaan, 15 menit sehari selama 28 hari. Dibuka dari browser HP, tablet, atau laptop.</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan app Level Up AI">
+  <div class="lb-inner">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup gambar">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <img id="lbImg"
+         src="img/hero-mockup.webp"
+         alt="Level Up AI: takut kegeser AI? Pakai dia buat naik level. Belajar pakai AI buat kerjaan dari HP, 15 menit sehari selama 28 hari" draggable="false">
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var FALLBACK_PRICE = 99000;
+  /* Opsional. Biarkan kosong: varian dideteksi otomatis dari store Scalev.
+     Isi hanya kalau kamu mau mengunci checkout ini ke satu varian tertentu. */
+  var TARGET_VARIANT_UNIQUE_ID = "";
+  var PRODUCT_NAME_HINT = "level up ai";
+  var POST_PAYMENT_REDIRECT_URL = "https://levelupai-kit.netlify.app/payment/success";
+  var PRODUCT_FALLBACK_NAME = "Level Up AI";
+  var LIST_PRICE = 299000; /* harga coret */
+
+  var state = {
+    item: null,          // { type, variantUniqueId | bundlePriceOptionUniqueId }
+    price: FALLBACK_PRICE,
+    paymentMethod: null,
+    afterCheckout: { type: "success_page" },
+    submitting: false
+  };
+
+  var el = {
+    form: document.getElementById("checkoutForm"),
+    name: document.getElementById("customerName"),
+    phone: document.getElementById("customerPhone"),
+    email: document.getElementById("customerEmail"),
+    payGroup: document.getElementById("payGroup"),
+    payInfo: document.getElementById("payInfo"),
+    payField: document.getElementById("payField"),
+    alertBox: document.getElementById("alertBox"),
+    alertTitle: document.getElementById("alertTitle"),
+    alertMsg: document.getElementById("alertMsg"),
+    submitBtn: document.getElementById("submitBtn"),
+    submitLabel: document.getElementById("submitLabel"),
+    rowPrice: document.getElementById("rowPrice"),
+    totalPrice: document.getElementById("totalPrice"),
+    rows: document.getElementById("rows"),
+    prodName: document.getElementById("prodName")
+  };
+
+  /* ---------------- money ---------------- */
+
+  function rupiah(n) {
+    var v = Number(n);
+    if (!isFinite(v)) v = 0;
+    return "Rp" + Math.round(v).toLocaleString("id-ID");
+  }
+
+  function renderTotals(summary) {
+    var extra = [];
+    var total = state.price;
+
+    if (summary) {
+      if (Number(summary.productPrice) > 0) state.price = Number(summary.productPrice);
+      if (Number(summary.otherIncome) > 0) {
+        extra.push([summary.otherIncomeName || "Biaya lainnya", Number(summary.otherIncome)]);
+      }
+      if (Number(summary.serviceFee) > 0) {
+        extra.push(["Biaya layanan", Number(summary.serviceFee)]);
+      }
+      total = Number(summary.grossRevenue) > 0 ? Number(summary.grossRevenue) : state.price;
+    }
+
+    var html = "";
+    if (LIST_PRICE > state.price) {
+      html += '<div class="row"><span class="lbl">Harga normal</span><span class="val"><s>' + rupiah(LIST_PRICE) + "</s></span></div>";
+      html += '<div class="row"><span class="lbl">Potongan perkenalan</span><span class="val disc">−' + rupiah(LIST_PRICE - state.price) + "</span></div>";
+    }
+    html += '<div class="row"><span class="lbl">Harga produk</span><span class="val">' + rupiah(state.price) + "</span></div>";
+    extra.forEach(function (r) {
+      html += '<div class="row"><span class="lbl">' + escapeHtml(r[0]) + '</span><span class="val">' + rupiah(r[1]) + "</span></div>";
+    });
+    el.rows.innerHTML = html;
+    el.totalPrice.textContent = rupiah(total);
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  /* ---------------- phone ---------------- */
+  /* Terima +628..., 628..., 08..., 8... lalu normalisasi ke 08... untuk Scalev */
+
+  function coreDigits(raw) {
+    var d = String(raw || "").replace(/\D/g, "");
+    if (d.indexOf("62") === 0) d = d.slice(2);
+    d = d.replace(/^0+/, "");
+    return d;
+  }
+
+  function phoneForSubmit(raw) {
+    var core = coreDigits(raw);
+    return core ? "0" + core : "";
+  }
+
+  function validPhone(raw) {
+    var core = coreDigits(raw);
+    return core.charAt(0) === "8" && core.length >= 9 && core.length <= 12;
+  }
+
+  el.phone.addEventListener("input", function () {
+    var pos = el.phone.selectionStart;
+    var before = el.phone.value;
+    var next = coreDigits(before);
+    if (next !== before) {
+      el.phone.value = next;
+      var diff = before.length - next.length;
+      try { el.phone.setSelectionRange(Math.max(0, pos - diff), Math.max(0, pos - diff)); } catch (e) {}
+    }
+    clearError(el.phone, "errPhone");
+  });
+
+  el.phone.addEventListener("blur", function () {
+    el.phone.value = coreDigits(el.phone.value);
+  });
+
+  /* ---------------- validation ---------------- */
+
+  function setError(input, errId, message) {
+    var box = document.getElementById(errId);
+    if (box) {
+      box.querySelector("span").textContent = message;
+      box.classList.add("on");
+    }
+    if (input) input.setAttribute("aria-invalid", "true");
+  }
+
+  function clearError(input, errId) {
+    var box = document.getElementById(errId);
+    if (box) box.classList.remove("on");
+    if (input) input.removeAttribute("aria-invalid");
+  }
+
+  [["customerName", "errName"], ["customerEmail", "errEmail"]].forEach(function (pair) {
+    var input = document.getElementById(pair[0]);
+    input.addEventListener("input", function () { clearError(input, pair[1]); });
+  });
+
+
+  /* ---------------- email: tampilkan ulang + cek salah ketik ---------------- */
+  var DOMAIN_FIX = {
+    "gmial.com":"gmail.com","gmai.com":"gmail.com","gmal.com":"gmail.com","gamil.com":"gmail.com",
+    "gmil.com":"gmail.com","gmail.co":"gmail.com","gmail.con":"gmail.com","gmail.cm":"gmail.com",
+    "gmaill.com":"gmail.com","gmail.comm":"gmail.com","gnail.com":"gmail.com","gmail.om":"gmail.com",
+    "gmali.com":"gmail.com","gmsil.com":"gmail.com","gmailcom":"gmail.com","gmail.c":"gmail.com",
+    "gemail.com":"gmail.com","gmaul.com":"gmail.com","gmail.vom":"gmail.com","gmail.xom":"gmail.com",
+    "yaho.com":"yahoo.com","yahooo.com":"yahoo.com","yahoo.con":"yahoo.com","yahho.com":"yahoo.com",
+    "yahoo.co.od":"yahoo.co.id","yahoo.coid":"yahoo.co.id","yahoo.co.ud":"yahoo.co.id",
+    "hotmial.com":"hotmail.com","hotmai.com":"hotmail.com","hotmail.con":"hotmail.com","homail.com":"hotmail.com",
+    "outlok.com":"outlook.com","outlook.con":"outlook.com","outllok.com":"outlook.com",
+    "iclod.com":"icloud.com","icloud.con":"icloud.com","icoud.com":"icloud.com"
+  };
+  var echoBox = document.getElementById("emailEcho");
+  var echoVal = document.getElementById("emailEchoVal");
+  var fixBox = document.getElementById("emailFix");
+  var fixBtn = document.getElementById("emailFixBtn");
+  function suggestEmail(v) {
+    var s = String(v || "").trim().toLowerCase();
+    var at = s.lastIndexOf("@");
+    if (at < 1) return "";
+    var dom = s.slice(at + 1);
+    if (DOMAIN_FIX[dom]) return s.slice(0, at + 1) + DOMAIN_FIX[dom];
+    return "";
+  }
+  function updateEmailHelp() {
+    var v = el.email.value.trim();
+    if (v.indexOf("@") > 0) {
+      echoVal.textContent = v;
+      echoBox.classList.add("on");
+    } else {
+      echoBox.classList.remove("on");
+    }
+    var sug = suggestEmail(v);
+    if (sug) {
+      fixBtn.textContent = sug;
+      fixBox.classList.add("on");
+    } else {
+      fixBox.classList.remove("on");
+    }
+  }
+  el.email.addEventListener("input", updateEmailHelp);
+  el.email.addEventListener("change", updateEmailHelp);
+  fixBtn.addEventListener("click", function () {
+    el.email.value = fixBtn.textContent;
+    clearError(el.email, "errEmail");
+    updateEmailHelp();
+    el.email.focus();
+  });
+
+  function validEmail(v) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(v || "").trim());
+  }
+
+  function validate() {
+    var firstBad = null;
+
+    clearError(el.name, "errName");
+    clearError(el.phone, "errPhone");
+    clearError(el.email, "errEmail");
+    clearError(null, "errPay");
+
+    if (el.name.value.trim().length < 2) {
+      setError(el.name, "errName", "Nama lengkap wajib diisi.");
+      firstBad = firstBad || el.name;
+    }
+
+    if (!coreDigits(el.phone.value)) {
+      setError(el.phone, "errPhone", "Nomor WhatsApp wajib diisi.");
+      firstBad = firstBad || el.phone;
+    } else if (!validPhone(el.phone.value)) {
+      setError(el.phone, "errPhone", "Format nomor belum benar. Contoh: 81234567890.");
+      firstBad = firstBad || el.phone;
+    }
+
+    if (!el.email.value.trim()) {
+      setError(el.email, "errEmail", "Email wajib diisi. Panduan Akses dikirim ke sini.");
+      firstBad = firstBad || el.email;
+    } else if (!validEmail(el.email.value)) {
+      setError(el.email, "errEmail", "Format email belum benar. Contoh: nama@email.com.");
+      firstBad = firstBad || el.email;
+    }
+
+    if (!state.paymentMethod) {
+      setError(null, "errPay", "Pilih salah satu metode pembayaran.");
+      firstBad = firstBad || el.payField;
+    }
+
+    return firstBad;
+  }
+
+  function showAlert(title, msg) {
+    el.alertTitle.textContent = title;
+    el.alertMsg.textContent = msg;
+    el.alertBox.classList.add("on");
+  }
+
+  function hideAlert() {
+    el.alertBox.classList.remove("on");
+  }
+
+  function scrollToTopOfForm(focusTarget) {
+    var top = el.alertBox.getBoundingClientRect().top + window.pageYOffset - 24;
+    try {
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    } catch (e) {
+      window.scrollTo(0, Math.max(0, top));
+    }
+    window.setTimeout(function () {
+      if (focusTarget && typeof focusTarget.focus === "function") {
+        focusTarget.focus({ preventScroll: true });
+      }
+    }, 350);
+  }
+
+  /* ---------------- runtime bootstrap ---------------- */
+
+  function pickItem(store) {
+    if (!store) return null;
+    var products = store.products || [];
+
+    function take(product, variant) {
+      state.price = Number(variant.price) || FALLBACK_PRICE;
+      if (product.name) el.prodName.textContent = product.name;
+      return { type: "product", variantUniqueId: variant.uniqueId, quantity: 1 };
+    }
+
+    /* 1. Varian yang dikunci manual, kalau TARGET_VARIANT_UNIQUE_ID diisi. */
+    if (TARGET_VARIANT_UNIQUE_ID) {
+      for (var p = 0; p < products.length; p++) {
+        var pv = products[p].variants || [];
+        for (var q = 0; q < pv.length; q++) {
+          if (pv[q] && pv[q].uniqueId === TARGET_VARIANT_UNIQUE_ID) return take(products[p], pv[q]);
+        }
+      }
+    }
+
+    /* 2. Deteksi otomatis: produk yang namanya mengandung PRODUCT_NAME_HINT. */
+    for (var n = 0; n < products.length; n++) {
+      var nm = String(products[n].name || "").toLowerCase();
+      if (PRODUCT_NAME_HINT && nm.indexOf(PRODUCT_NAME_HINT) !== -1) {
+        var nv = products[n].variants || [];
+        for (var r = 0; r < nv.length; r++) {
+          if (nv[r] && nv[r].uniqueId) return take(products[n], nv[r]);
+        }
+      }
+    }
+
+    /* 3. Cadangan terakhir: varian pertama yang tersedia di store. */
+    for (var i = 0; i < products.length; i++) {
+      var variants = products[i].variants || [];
+      for (var j = 0; j < variants.length; j++) {
+        if (variants[j] && variants[j].uniqueId) return take(products[i], variants[j]);
+      }
+    }
+    var bundles = store.bundlePriceOptions || [];
+    if (bundles.length && bundles[0].uniqueId) {
+      state.price = Number(bundles[0].price) || FALLBACK_PRICE;
+      if (bundles[0].name) el.prodName.textContent = bundles[0].name;
+      return { type: "bundle", bundlePriceOptionUniqueId: bundles[0].uniqueId, quantity: 1 };
+    }
+    return null;
+  }
+
+  var DEFERRED_METHODS = ["payment_link", "invoice"];
+
+  function isDeferred(value) {
+    return DEFERRED_METHODS.indexOf(String(value || "").toLowerCase()) !== -1;
+  }
+
+  function setPayInfo(text) {
+    var span = el.payInfo.querySelector("span");
+    if (span) span.textContent = text;
+  }
+
+  /* Urutan metode bayar: BCA VA, QRIS, Invoice/PayLink (pilih di halaman berikutnya), VA bank lain, lalu sisanya sesuai urutan dari Scalev. */
+  function kunciMetode(value) {
+    return String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, "_");
+  }
+
+  function rankMetode(value) {
+    var k = kunciMetode(value);
+    if (k === "va_bca" || k === "bca_va") return 0;
+    if (k === "qris") return 1;
+    if (isDeferred(value)) return 2;
+    if (k.indexOf("va_") === 0 || /_va$/.test(k)) return 3;
+    return 4;
+  }
+
+  function urutkanMetode(list) {
+    return list
+      .map(function (o, i) { return { o: o, i: i, r: rankMetode(o.value) }; })
+      .sort(function (a, b) { return a.r - b.r || a.i - b.i; })
+      .map(function (x) { return x.o; });
+  }
+
+  function renderPayment(options) {
+    var list = (options || []).filter(function (o) { return o && o.value; });
+    list = urutkanMetode(list);
+
+    /* Runtime belum siap atau store belum kirim metode: pakai PayLink. */
+    if (list.length === 0) {
+      state.paymentMethod = "payment_link";
+      setPayInfo("Metode pembayaran dipilih di halaman berikutnya. Tersedia QRIS, transfer bank, dan e-wallet.");
+      return;
+    }
+
+    /* Satu metode: kunci pilihan, tapi sebutkan metodenya dengan jujur. */
+    if (list.length === 1) {
+      var only = list[0];
+      state.paymentMethod = only.value;
+
+      if (isDeferred(only.value)) {
+        setPayInfo("Metode pembayaran dipilih di halaman berikutnya. Tersedia QRIS, transfer bank, dan e-wallet.");
+        return;
+      }
+
+      el.payInfo.remove();
+      var locked = document.createElement("div");
+      locked.className = "payopt sel locked";
+      if (only.logoUrl) {
+        var lockedLogo = document.createElement("img");
+        lockedLogo.src = only.logoUrl;
+        lockedLogo.alt = "";
+        lockedLogo.loading = "lazy";
+        locked.appendChild(lockedLogo);
+      }
+      var lockedText = document.createElement("span");
+      lockedText.textContent = only.display || only.value;
+      locked.appendChild(lockedText);
+      el.payGroup.appendChild(locked);
+      el.payGroup.removeAttribute("role");
+      return;
+    }
+
+    /* Beberapa metode: tampilkan pilihan. */
+    el.payInfo.remove();
+    list.forEach(function (opt, i) {
+      var id = "pay_" + i;
+      var wrap = document.createElement("label");
+      wrap.className = "payopt";
+      wrap.setAttribute("for", id);
+
+      var radio = document.createElement("input");
+      radio.type = "radio";
+      radio.name = "paymentMethod";
+      radio.id = id;
+      radio.value = opt.value;
+
+      var text = document.createElement("span");
+      text.textContent = opt.display || opt.value;
+
+      wrap.appendChild(radio);
+      if (opt.logoUrl) {
+        var logo = document.createElement("img");
+        logo.src = opt.logoUrl;
+        logo.alt = "";
+        logo.loading = "lazy";
+        wrap.appendChild(logo);
+      }
+      wrap.appendChild(text);
+
+      if (isDeferred(opt.value)) {
+        var note = document.createElement("small");
+        note.className = "paynote";
+        note.textContent = "Pilih metodenya di halaman berikutnya";
+        wrap.appendChild(note);
+      }
+
+      el.payGroup.appendChild(wrap);
+
+      radio.addEventListener("change", function () {
+        state.paymentMethod = opt.value;
+        clearError(null, "errPay");
+        Array.prototype.forEach.call(el.payGroup.querySelectorAll(".payopt"), function (n) {
+          n.classList.remove("sel");
+        });
+        wrap.classList.add("sel");
+        refreshSummary();
+      });
+    });
+  }
+
+  function refreshSummary() {
+    var scalev = window.Scalev;
+    if (!scalev || !scalev.checkout || !scalev.checkout.estimateSummary || !state.item || !state.paymentMethod) {
+      renderTotals(null);
+      return;
+    }
+    scalev.checkout
+      .estimateSummary({ items: [state.item], paymentMethod: state.paymentMethod })
+      .then(function (summary) { renderTotals(summary); })
+      .catch(function () { renderTotals(null); });
+  }
+
+  function prefill() {
+    var scalev = window.Scalev;
+    if (!scalev || !scalev.prefill || !scalev.prefill.get) return;
+    scalev.prefill.get().then(function (data) {
+      if (!data || !data.customer) return;
+      if (!el.name.value && data.customer.name) el.name.value = data.customer.name;
+      if (!el.phone.value && data.customer.phone) el.phone.value = coreDigits(data.customer.phone);
+      if (!el.email.value && data.customer.email) el.email.value = data.customer.email; updateEmailHelp();
+    }).catch(function () {});
+  }
+
+  function boot() {
+    renderTotals(null);
+
+    var scalev = window.Scalev;
+    if (!scalev || !scalev.data || !scalev.data.get) {
+      state.paymentMethod = "payment_link";
+      return;
+    }
+
+    var data;
+    try { data = scalev.data.get() || {}; } catch (e) { data = {}; }
+
+    /* Kode akses dikirim lewat email otomatis Scalev, jadi pembeli selalu
+       diarahkan ke halaman sukses Level Up AI, apa pun setelan afterCheckout di Scalev. */
+    state.afterCheckout = { type: "success_page" };
+
+    state.item = pickItem(data.store);
+    renderPayment(data.store && data.store.paymentMethodOptions);
+    renderTotals(null);
+    refreshSummary();
+    prefill();
+  }
+
+  /* ---------------- redirect after order ---------------- */
+
+  var PAYMENT_INSTRUCTION_METHODS = ["va", "qris", "card", "invoice", "alfamart", "ovo", "dana", "shopeepay", "linkaja", "gopay"];
+
+  function methodForRedirect(method) {
+    if (typeof method !== "string") return method;
+    var lower = method.toLowerCase();
+    if (lower.indexOf("va:") === 0) return "va";
+    if (lower.indexOf("bt:") === 0) return "bank_transfer";
+    return method;
+  }
+
+  function publicOrderUrl(order) {
+    if (order.publicOrderUrl) return order.publicOrderUrl;
+    return new URL("/o/" + order.secretSlug, window.location.origin).toString();
+  }
+
+  function paymentInstructionUrl(order) {
+    if (order.status === "draft") return publicOrderUrl(order);
+    if (order.paymentUrl) return order.paymentUrl;
+    var url = new URL(publicOrderUrl(order));
+    url.pathname = url.pathname.replace(/\/$/, "") + "/success";
+    return url.toString();
+  }
+
+  function whatsappUrl(phone, order) {
+    var clean = String(phone || "").replace(/[^\d]/g, "");
+    return "https://api.whatsapp.com/send/?phone=" + clean + "&text=" + (order.chatMessage || "");
+  }
+
+  function withCurrentQuery(url) {
+    var next = new URL(url, window.location.href);
+    new URLSearchParams(window.location.search).forEach(function (value, key) {
+      next.searchParams.set(key, value);
+    });
+    return next.toString();
+  }
+
+  function navigate(url) {
+    if (window.self !== window.top) {
+      window.parent.postMessage(url, "*");
+      return;
+    }
+    window.location.assign(url);
+  }
+
+  function redirectAfterOrder(order) {
+    var cfg = state.afterCheckout || { type: "success_page" };
+    var method = methodForRedirect(state.paymentMethod || order.paymentMethod);
+    var type = PAYMENT_INSTRUCTION_METHODS.indexOf(method) !== -1 ? "success_page" : cfg.type;
+
+    if (type === "direct_to_whatsapp") {
+      return navigate(order.handlerPhone ? whatsappUrl(order.handlerPhone, order) : publicOrderUrl(order));
+    }
+    if (type === "direct_to_custom_whatsapp") {
+      return navigate(whatsappUrl(cfg.customWhatsappPhone, order));
+    }
+    if (type === "other_page" && cfg.otherPagePath) {
+      return navigate(withCurrentQuery(cfg.otherPagePath));
+    }
+    if (type === "order_page") {
+      return navigate(publicOrderUrl(order));
+    }
+    if (type === "custom_url" && cfg.customUrl) {
+      return navigate(cfg.customUrl);
+    }
+    return navigate(paymentInstructionUrl(order));
+  }
+
+  /* ---------------- submit ---------------- */
+
+  function setBusy(on) {
+    state.submitting = on;
+    el.submitBtn.disabled = on;
+    el.submitBtn.classList.toggle("busy", on);
+    el.submitLabel.textContent = on ? "Memproses pesanan..." : "Lanjut ke Pembayaran";
+  }
+
+  el.form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (state.submitting) return;
+
+    hideAlert();
+    var firstBad = validate();
+
+    if (firstBad) {
+      showAlert("Ada yang belum diisi", "Cek lagi kolom yang ditandai merah di bawah, lalu kirim ulang.");
+      scrollToTopOfForm(firstBad);
+      return;
+    }
+
+    var scalev = window.Scalev;
+    if (!scalev || !scalev.checkout || !scalev.checkout.createOrder) {
+      showAlert("Checkout belum siap", "Halaman belum terhubung ke sistem pembayaran. Muat ulang halaman ini lalu coba lagi.");
+      scrollToTopOfForm(el.alertBox);
+      return;
+    }
+
+    if (!state.item) {
+      showAlert("Produk belum tersedia", "Produk belum bisa dipesan saat ini. Muat ulang halaman atau coba beberapa saat lagi.");
+      scrollToTopOfForm(el.alertBox);
+      return;
+    }
+
+    setBusy(true);
+
+    var payload = {
+      customer: {
+        name: el.name.value.trim(),
+        phone: phoneForSubmit(el.phone.value),
+        email: el.email.value.trim()
+      },
+      items: [state.item],
+      paymentMethod: state.paymentMethod,
+      eventSourceUrl: window.location.href,
+      /* Setelah pembayaran terverifikasi, Scalev arahkan pembeli ke halaman success app. */
+      isPostPaymentRedirectEnabled: true,
+      postPaymentRedirectUrl: POST_PAYMENT_REDIRECT_URL
+    };
+
+    if (scalev.prefill && scalev.prefill.save) {
+      try { scalev.prefill.save({ customer: payload.customer }, { source: "checkout_form" }); } catch (e) {}
+    }
+
+    scalev.checkout.createOrder(payload)
+      .then(function (order) {
+        redirectAfterOrder(order);
+      })
+      .catch(function (error) {
+        setBusy(false);
+        showAlert(
+          "Pesanan gagal dibuat",
+          (error && error.message) ? error.message : "Terjadi kendala saat memproses pesanan. Coba lagi sebentar."
+        );
+        scrollToTopOfForm(el.alertBox);
+      });
+  });
+
+  /* ---------------- lightbox ---------------- */
+
+  var lb = document.getElementById("lightbox");
+  var lbClose = document.getElementById("lbClose");
+  var lastFocus = null;
+
+  function openLb() {
+    lastFocus = document.activeElement;
+    lb.classList.add("on");
+    document.body.style.overflow = "hidden";
+    lbClose.focus();
+  }
+
+  function closeLb() {
+    lb.classList.remove("on");
+    document.body.style.overflow = "";
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
+
+  document.getElementById("zoomBtn").addEventListener("click", openLb);
+  document.getElementById("zoomLink").addEventListener("click", openLb);
+  lbClose.addEventListener("click", closeLb);
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && lb.classList.contains("on")) closeLb();
+  });
+
+  /* proteksi gambar: tanpa klik kanan, tanpa drag, tanpa buka tab baru */
+  Array.prototype.forEach.call(document.querySelectorAll("#thumbImg, #lbImg, #zoomBtn"), function (node) {
+    node.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    node.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    node.addEventListener("auxclick", function (e) { e.preventDefault(); });
+    node.addEventListener("mousedown", function (e) { if (e.button === 1) e.preventDefault(); });
+  });
+
+  /* ---------------- go ---------------- */
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
+</script>
+</body>
+</html>
